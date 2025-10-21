@@ -1,0 +1,9 @@
+{
+  "language": "en",
+  "wake_word": "assistant",
+  "speech_engine": "pyttsx3",
+  "use_gtts_fallback": true,
+  "volume": 0.9,
+  "rate": 160,
+  "default_browser": "chrome"
+}
