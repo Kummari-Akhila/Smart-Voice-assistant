@@ -1,27 +1,10 @@
-# Byte-compiled / cache
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# Virtual env
-venv/
-.env/
-env/
-*.env
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Misc
+*.pyc
+temp_*.mp3
 *.mp3
-*.wav
+*.docx
+*.pptx
+*.exe
+*.env
+assistant_memory.txt
+assistant_name.txt
